@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aleppo-med59-v2';
+const CACHE_NAME = 'aleppo-med59-v3';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
